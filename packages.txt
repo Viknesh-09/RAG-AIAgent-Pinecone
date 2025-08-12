@@ -1,0 +1,8 @@
+# System packages required for Streamlit Cloud deployment
+# These packages will be installed via apt-get
+
+# For PDF processing
+poppler-utils
+
+# For text processing
+libmagic1
